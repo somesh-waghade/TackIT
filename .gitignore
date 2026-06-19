@@ -17,6 +17,9 @@ target/
 .settings/
 .vscode/
 
+# Temp build helper files
+sources.txt
+
 # OS specific files
 Thumbs.db
 .DS_Store
